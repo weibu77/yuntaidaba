@@ -1,0 +1,32 @@
+# Keil / MDK-ARM build outputs
+Objects/
+Listings/
+DebugConfig/
+
+# Keil user/session files
+*.uvguix.*
+*.uvgui.*
+*.uvoptx
+*.uvgui
+*.uvguix
+*.bak
+*.dep
+
+# Generated/debug artifacts
+*.axf
+*.hex
+*.bin
+*.map
+*.lst
+*.lnp
+*.o
+*.crf
+*.d
+*.htm
+*.scvd
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
